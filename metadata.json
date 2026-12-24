@@ -1,0 +1,6 @@
+{
+  "name": "Navidad Marco",
+  "description": "Aplicación instalable para colocar tus fotos en marcos navideños, ajustar encuadre, añadir dedicatorias y guardarlas en alta calidad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
